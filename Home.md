@@ -2,6 +2,8 @@
 ***
 
 **Objectif du projet**
+
+
 Approximation de π par la méthode de Monte Carlo
 
 **Principe**
