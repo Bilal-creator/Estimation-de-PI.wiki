@@ -1,8 +1,7 @@
 ***Welcome to the wiki!***
-
-**Objectif du projet**
 ***
 
+**Objectif du projet**
 Approximation de π par la méthode de Monte Carlo
 
 **Principe**
