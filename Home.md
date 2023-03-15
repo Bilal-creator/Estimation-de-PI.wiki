@@ -6,8 +6,12 @@
 
 Approximation de π par la méthode de Monte Carlo
 
+***
 **Principe**
+
+
 On utilise une suite de nombre pseudo-aléatoire pour approximer π
+***
 
 **Guidelines**
 On génère un grand nombre n de points de coordonnées comprise entre (0,0) et (1,1).
